@@ -1,0 +1,76 @@
+# Build outputs
+/build/
+/cmake-build-*/
+/out/
+/bin/
+/obj/
+/lib/
+/*.o
+/*.obj
+/*.a
+/*.lib
+/*.so
+/*.dll
+/*.dylib
+/*.exe
+/*.pdb
+/*.ilk
+/*.pch
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+!**/Makefile
+
+# IDEs and editors
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+*.code-workspace
+*.suo
+*.user
+
+# CUDA / profiling artifacts
+*.ptx
+*.cubin
+*.fatbin
+*.nvvp
+*.nsys-rep
+*.ncu-rep
+*.prof
+*.profraw
+
+# Benchmark outputs and generated data
+/results/
+/benchmark-results/
+/profiles/
+/data/generated/
+/*.csv
+/*.jsonl
+
+# Python tooling (for future analysis scripts)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
